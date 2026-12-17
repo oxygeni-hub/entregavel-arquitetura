@@ -1,0 +1,198 @@
+<svg viewBox="0 0 1540 1150" width="1540" height="1150" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="a-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#1e6fd9"/></marker><marker id="a-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#7b3fe4"/></marker><marker id="a-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#e67e22"/></marker><marker id="a-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#616161"/></marker><marker id="a-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#2e7d32"/></marker><marker id="a-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#c62828"/></marker><filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.12"/></filter></defs>
+<rect x="0" y="0" width="1540" height="1150" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="770.0" y="38" font-size="24" font-weight="700" text-anchor="middle" fill="#1a1a1a">RangoJá — Diagrama de Componentes (UML)</text>
+<text x="770.0" y="62" font-size="13" font-weight="400" text-anchor="middle" fill="#666">Visão lógica de alto nível: principais componentes, responsabilidades e formas de comunicação</text>
+<rect x="1170" y="80" width="320" height="128" rx="6" fill="#fafafa" stroke="#ddd" stroke-width="1.5"/>
+<text x="1182" y="100" font-size="12" font-weight="700" text-anchor="start" fill="#333">Legenda</text>
+<path d="M1184,116 L1228,116" fill="none" stroke="#1e6fd9" stroke-width="2.2"/>
+<text x="1238" y="120" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Chamada síncrona REST (HTTPS/JSON)</text>
+<path d="M1184,135 L1228,135" fill="none" stroke="#7b3fe4" stroke-width="2.2"/>
+<text x="1238" y="139" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Conexão WebSocket (WSS)</text>
+<path d="M1184,154 L1228,154" fill="none" stroke="#e67e22" stroke-width="2.2" stroke-dasharray="7,5"/>
+<text x="1238" y="158" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Evento assíncrono (SNS/SQS)</text>
+<path d="M1184,173 L1228,173" fill="none" stroke="#616161" stroke-width="2.2"/>
+<text x="1238" y="177" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Acesso a dados (SQL, Redis, S3)</text>
+<path d="M1184,192 L1228,192" fill="none" stroke="#212121" stroke-width="2.2" stroke-dasharray="3,4"/>
+<text x="1238" y="196" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Integração externa (HTTPS)</text>
+<rect x="60" y="92" width="300" height="82" rx="6" fill="#eceff1" stroke="#37474f" stroke-width="2" filter="url(#sh)"/>
+<rect x="330" y="102" width="18" height="22" fill="#fff" stroke="#37474f" stroke-width="1.5"/><rect x="325" y="106" width="10" height="5" fill="#fff" stroke="#37474f" stroke-width="1.5"/><rect x="325" y="115" width="10" height="5" fill="#fff" stroke="#37474f" stroke-width="1.5"/>
+<text x="72" y="112" font-size="10.5" font-weight="400" text-anchor="start" fill="#37474f" font-style="italic">«component» cliente</text>
+<text x="72" y="132" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">App Cliente</text>
+<text x="72" y="152.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Android/iOS · busca, pedido, pagamento, rastreio</text>
+<rect x="430" y="92" width="300" height="82" rx="6" fill="#eceff1" stroke="#37474f" stroke-width="2" filter="url(#sh)"/>
+<rect x="700" y="102" width="18" height="22" fill="#fff" stroke="#37474f" stroke-width="1.5"/><rect x="695" y="106" width="10" height="5" fill="#fff" stroke="#37474f" stroke-width="1.5"/><rect x="695" y="115" width="10" height="5" fill="#fff" stroke="#37474f" stroke-width="1.5"/>
+<text x="442" y="112" font-size="10.5" font-weight="400" text-anchor="start" fill="#37474f" font-style="italic">«component» cliente</text>
+<text x="442" y="132" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">Painel do Restaurante</text>
+<text x="442" y="152.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Web (SPA) · recebe e gerencia pedidos</text>
+<rect x="800" y="92" width="300" height="82" rx="6" fill="#eceff1" stroke="#37474f" stroke-width="2" filter="url(#sh)"/>
+<rect x="1070" y="102" width="18" height="22" fill="#fff" stroke="#37474f" stroke-width="1.5"/><rect x="1065" y="106" width="10" height="5" fill="#fff" stroke="#37474f" stroke-width="1.5"/><rect x="1065" y="115" width="10" height="5" fill="#fff" stroke="#37474f" stroke-width="1.5"/>
+<text x="812" y="112" font-size="10.5" font-weight="400" text-anchor="start" fill="#37474f" font-style="italic">«component» cliente</text>
+<text x="812" y="132" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">App Entregador</text>
+<text x="812" y="152.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Android · corridas e envio de GPS</text>
+<rect x="60" y="250" width="900" height="440" rx="6" fill="#eaf2fd" stroke="#1e6fd9" stroke-width="2" filter="url(#sh)"/>
+<rect x="930" y="260" width="18" height="22" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="925" y="264" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="925" y="273" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/>
+<text x="72" y="270" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«component» «subsystem»</text>
+<text x="72" y="290" font-size="16" font-weight="700" text-anchor="start" fill="#1a1a1a">API Core — Monolito Modular</text>
+<text x="72" y="310.0" font-size="12" font-weight="400" text-anchor="start" fill="#444">Um único processo e um único deploy, dividido em módulos com fronteiras rígidas.</text>
+<line x1="510" y1="250" x2="510" y2="234" stroke="#1e6fd9" stroke-width="2"/><circle cx="510" cy="227" r="7" fill="#fff" stroke="#1e6fd9" stroke-width="2"/>
+<text x="522" y="245" font-size="11.5" font-weight="700" text-anchor="start" fill="#1e6fd9">API REST · HTTPS/JSON</text>
+<rect x="80" y="330" width="200" height="130" rx="6" fill="#ffffff" stroke="#1e6fd9" stroke-width="2" filter="url(#sh)"/>
+<rect x="250" y="340" width="18" height="22" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="245" y="344" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="245" y="353" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/>
+<text x="92" y="350" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«módulo»</text>
+<text x="92" y="370" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Identidade e Acesso</text>
+<text x="92" y="390.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Cadastro e login por SMS</text>
+<text x="92" y="405.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">(código de verificação)</text>
+<text x="92" y="420.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">Emite e renova tokens JWT</text>
+<text x="92" y="436.2" font-size="11" font-weight="400" text-anchor="start" fill="#444">Perfis e permissões</text>
+<rect x="300" y="330" width="200" height="130" rx="6" fill="#ffffff" stroke="#1e6fd9" stroke-width="2" filter="url(#sh)"/>
+<rect x="470" y="340" width="18" height="22" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="465" y="344" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="465" y="353" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/>
+<text x="312" y="350" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«módulo»</text>
+<text x="312" y="370" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Catálogo e Busca</text>
+<text x="312" y="390.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Restaurantes, cardápios, fotos</text>
+<text x="312" y="405.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">Busca por proximidade</text>
+<text x="312" y="420.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">(PostGIS) com cache Redis</text>
+<text x="312" y="436.2" font-size="11" font-weight="400" text-anchor="start" fill="#444">Horário de funcionamento</text>
+<rect x="520" y="330" width="200" height="130" rx="6" fill="#ffffff" stroke="#1e6fd9" stroke-width="2" filter="url(#sh)"/>
+<rect x="690" y="340" width="18" height="22" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="685" y="344" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="685" y="353" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/>
+<text x="532" y="350" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«módulo»</text>
+<text x="532" y="370" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Pedidos</text>
+<text x="532" y="390.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Carrinho e criação do pedido</text>
+<text x="532" y="405.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">Máquina de estados: criado →</text>
+<text x="532" y="420.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">aceito → pronto → a caminho</text>
+<text x="532" y="436.2" font-size="11" font-weight="400" text-anchor="start" fill="#444">→ entregue / cancelado</text>
+<rect x="740" y="330" width="200" height="130" rx="6" fill="#ffffff" stroke="#1e6fd9" stroke-width="2" filter="url(#sh)"/>
+<rect x="910" y="340" width="18" height="22" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="905" y="344" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="905" y="353" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/>
+<text x="752" y="350" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«módulo»</text>
+<text x="752" y="370" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Pagamentos</text>
+<text x="752" y="390.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Cobrança via gateway com</text>
+<text x="752" y="405.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">cartão tokenizado e Pix</text>
+<text x="752" y="420.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">Webhook de confirmação</text>
+<text x="752" y="436.2" font-size="11" font-weight="400" text-anchor="start" fill="#444">Estornos e conciliação</text>
+<rect x="80" y="475" width="200" height="130" rx="6" fill="#ffffff" stroke="#1e6fd9" stroke-width="2" filter="url(#sh)"/>
+<rect x="250" y="485" width="18" height="22" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="245" y="489" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="245" y="498" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/>
+<text x="92" y="495" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«módulo»</text>
+<text x="92" y="515" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Despacho</text>
+<text x="92" y="535.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Acha entregadores próximos</text>
+<text x="92" y="550.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">(Redis GEO) e oferta corrida</text>
+<text x="92" y="565.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">Calcula ETA via mapas</text>
+<text x="92" y="581.2" font-size="11" font-weight="400" text-anchor="start" fill="#444">Reoferta se ninguém aceitar</text>
+<rect x="300" y="475" width="200" height="130" rx="6" fill="#ffffff" stroke="#1e6fd9" stroke-width="2" filter="url(#sh)"/>
+<rect x="470" y="485" width="18" height="22" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="465" y="489" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="465" y="498" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/>
+<text x="312" y="495" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«módulo»</text>
+<text x="312" y="515" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Repasses</text>
+<text x="312" y="535.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Comissão por pedido</text>
+<text x="312" y="550.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">Extrato do restaurante e</text>
+<text x="312" y="565.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">do entregador</text>
+<text x="312" y="581.2" font-size="11" font-weight="400" text-anchor="start" fill="#444">Repasse semanal (job agendado)</text>
+<rect x="520" y="475" width="200" height="130" rx="6" fill="#ffffff" stroke="#1e6fd9" stroke-width="2" filter="url(#sh)"/>
+<rect x="690" y="485" width="18" height="22" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="685" y="489" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/><rect x="685" y="498" width="10" height="5" fill="#fff" stroke="#1e6fd9" stroke-width="1.5"/>
+<text x="532" y="495" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«módulo»</text>
+<text x="532" y="515" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Avaliações</text>
+<text x="532" y="535.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Notas e comentários sobre</text>
+<text x="532" y="550.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">restaurante e entregador</text>
+<text x="532" y="565.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">Média exibida no catálogo</text>
+<rect x="740" y="475" width="200" height="130" rx="6" fill="#fffaf3" stroke="#e67e22" stroke-width="2" filter="url(#sh)"/>
+<rect x="910" y="485" width="18" height="22" fill="#fff" stroke="#e67e22" stroke-width="1.5"/><rect x="905" y="489" width="10" height="5" fill="#fff" stroke="#e67e22" stroke-width="1.5"/><rect x="905" y="498" width="10" height="5" fill="#fff" stroke="#e67e22" stroke-width="1.5"/>
+<text x="752" y="495" font-size="10.5" font-weight="400" text-anchor="start" fill="#e67e22" font-style="italic">«módulo»</text>
+<text x="752" y="515" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Publicador de Eventos</text>
+<text x="752" y="535.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Grava o evento na tabela</text>
+<text x="752" y="550.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">outbox, na mesma transação</text>
+<text x="752" y="565.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">do pedido, e publica no</text>
+<text x="752" y="581.2" font-size="11" font-weight="400" text-anchor="start" fill="#444">barramento (padrão Outbox)</text>
+<text x="80" y="645" font-size="11.5" font-weight="400" text-anchor="start" fill="#1e4f8f">Regra de fronteira: módulos conversam só por interfaces internas (chamada em memória) e cada um lê e grava</text>
+<text x="80" y="662" font-size="11.5" font-weight="400" text-anchor="start" fill="#1e4f8f">apenas o próprio schema no banco. Isso permite extrair um módulo para serviço próprio no futuro, se for preciso.</text>
+<rect x="1060" y="250" width="420" height="200" rx="6" fill="#f2ecfd" stroke="#7b3fe4" stroke-width="2" filter="url(#sh)"/>
+<rect x="1450" y="260" width="18" height="22" fill="#fff" stroke="#7b3fe4" stroke-width="1.5"/><rect x="1445" y="264" width="10" height="5" fill="#fff" stroke="#7b3fe4" stroke-width="1.5"/><rect x="1445" y="273" width="10" height="5" fill="#fff" stroke="#7b3fe4" stroke-width="1.5"/>
+<text x="1072" y="270" font-size="10.5" font-weight="400" text-anchor="start" fill="#7b3fe4" font-style="italic">«component»</text>
+<text x="1072" y="290" font-size="15" font-weight="700" text-anchor="start" fill="#1a1a1a">Serviço de Tempo Real</text>
+<text x="1072" y="310.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">Mantém as conexões WebSocket dos três apps</text>
+<text x="1072" y="326.1" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">Recebe o GPS do entregador a cada 5 s e grava</text>
+<text x="1072" y="342.2" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">a última posição no Redis</text>
+<text x="1072" y="358.3" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">Envia a posição ao cliente e o alerta de novo</text>
+<text x="1072" y="374.4" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">pedido ao painel do restaurante</text>
+<text x="1072" y="390.5" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">Valida o JWT emitido pela Identidade</text>
+<line x1="1270" y1="250" x2="1270" y2="234" stroke="#7b3fe4" stroke-width="2"/><circle cx="1270" cy="227" r="7" fill="#fff" stroke="#7b3fe4" stroke-width="2"/>
+<text x="1282" y="245" font-size="11.5" font-weight="700" text-anchor="start" fill="#7b3fe4">WSS /ws</text>
+<rect x="1060" y="510" width="420" height="100" rx="6" fill="#fff3e0" stroke="#e67e22" stroke-width="2" filter="url(#sh)"/>
+<rect x="1450" y="520" width="18" height="22" fill="#fff" stroke="#e67e22" stroke-width="1.5"/><rect x="1445" y="524" width="10" height="5" fill="#fff" stroke="#e67e22" stroke-width="1.5"/><rect x="1445" y="533" width="10" height="5" fill="#fff" stroke="#e67e22" stroke-width="1.5"/>
+<text x="1072" y="530" font-size="10.5" font-weight="400" text-anchor="start" fill="#e67e22" font-style="italic">«component» «queue»</text>
+<text x="1072" y="550" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">Barramento de Eventos</text>
+<text x="1072" y="570.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">Amazon SNS (tópico eventos-pedido) + uma fila SQS</text>
+<text x="1072" y="586.1" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">por consumidor, com fila de mensagens mortas (DLQ)</text>
+<rect x="1060" y="670" width="420" height="140" rx="6" fill="#e0f2f1" stroke="#00897b" stroke-width="2" filter="url(#sh)"/>
+<rect x="1450" y="680" width="18" height="22" fill="#fff" stroke="#00897b" stroke-width="1.5"/><rect x="1445" y="684" width="10" height="5" fill="#fff" stroke="#00897b" stroke-width="1.5"/><rect x="1445" y="693" width="10" height="5" fill="#fff" stroke="#00897b" stroke-width="1.5"/>
+<text x="1072" y="690" font-size="10.5" font-weight="400" text-anchor="start" fill="#00897b" font-style="italic">«component»</text>
+<text x="1072" y="710" font-size="15" font-weight="700" text-anchor="start" fill="#1a1a1a">Worker de Notificações</text>
+<text x="1072" y="730.0" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">Consome a fila-notificacoes</text>
+<text x="1072" y="746.1" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">Envia push, SMS (inclusive código de login) e e-mail</text>
+<text x="1072" y="762.2" font-size="11.5" font-weight="400" text-anchor="start" fill="#444">Retentativa automática; falha definitiva vai p/ DLQ</text>
+<path d="M60,832 A140.0,12 0 0 1 340,832 L340,920 A140.0,12 0 0 1 60,920 Z" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" filter="url(#sh)"/><ellipse cx="200.0" cy="832" rx="140.0" ry="12" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="200.0" y="862" font-size="10.5" font-weight="400" text-anchor="middle" fill="#2e7d32" font-style="italic">«datastore»</text>
+<text x="200.0" y="880" font-size="14" font-weight="700" text-anchor="middle" fill="#1a1a1a">PostgreSQL + PostGIS</text>
+<text x="200.0" y="898.0" font-size="11" font-weight="400" text-anchor="middle" fill="#444">Amazon RDS · um schema por módulo</text>
+<path d="M400,832 A115.0,12 0 0 1 630,832 L630,920 A115.0,12 0 0 1 400,920 Z" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" filter="url(#sh)"/><ellipse cx="515.0" cy="832" rx="115.0" ry="12" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="515.0" y="862" font-size="10.5" font-weight="400" text-anchor="middle" fill="#2e7d32" font-style="italic">«object store»</text>
+<text x="515.0" y="880" font-size="14" font-weight="700" text-anchor="middle" fill="#1a1a1a">Armazenamento S3</text>
+<text x="515.0" y="898.0" font-size="11" font-weight="400" text-anchor="middle" fill="#444">Fotos de cardápio</text>
+<text x="515.0" y="913.4" font-size="11" font-weight="400" text-anchor="middle" fill="#444">build do painel web</text>
+<path d="M690,832 A131.0,12 0 0 1 952,832 L952,920 A131.0,12 0 0 1 690,920 Z" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2" filter="url(#sh)"/><ellipse cx="821.0" cy="832" rx="131.0" ry="12" fill="#e8f5e9" stroke="#2e7d32" stroke-width="2"/>
+<text x="821.0" y="862" font-size="10.5" font-weight="400" text-anchor="middle" fill="#2e7d32" font-style="italic">«cache»</text>
+<text x="821.0" y="880" font-size="14" font-weight="700" text-anchor="middle" fill="#1a1a1a">Redis</text>
+<text x="821.0" y="898.0" font-size="11" font-weight="400" text-anchor="middle" fill="#444">Cache · posições (GEO)</text>
+<text x="821.0" y="913.4" font-size="11" font-weight="400" text-anchor="middle" fill="#444">pub/sub do tempo real</text>
+<rect x="220" y="1010" width="260" height="64" rx="6" fill="#f5f5f5" stroke="#212121" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="350.0" y="1028" font-size="10.5" font-weight="400" text-anchor="middle" fill="#555" font-style="italic">«external system»</text>
+<text x="350.0" y="1046" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">Gateway de Pagamento</text>
+<text x="350.0" y="1063" font-size="11" font-weight="400" text-anchor="middle" fill="#555">cartão (tokenização) e Pix</text>
+<rect x="540" y="1010" width="280" height="64" rx="6" fill="#f5f5f5" stroke="#212121" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="680.0" y="1028" font-size="10.5" font-weight="400" text-anchor="middle" fill="#555" font-style="italic">«external system»</text>
+<text x="680.0" y="1046" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">Plataforma de Mapas</text>
+<text x="680.0" y="1063" font-size="11" font-weight="400" text-anchor="middle" fill="#555">endereço, rota e tempo estimado</text>
+<rect x="1060" y="890" width="200" height="64" rx="6" fill="#f5f5f5" stroke="#212121" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="1160.0" y="908" font-size="10.5" font-weight="400" text-anchor="middle" fill="#555" font-style="italic">«external system»</text>
+<text x="1160.0" y="926" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">Push FCM / APNs</text>
+<text x="1160.0" y="943" font-size="11" font-weight="400" text-anchor="middle" fill="#555">Android e iOS</text>
+<rect x="1280" y="890" width="200" height="64" rx="6" fill="#f5f5f5" stroke="#212121" stroke-width="1.5" stroke-dasharray="5,4"/>
+<text x="1380.0" y="908" font-size="10.5" font-weight="400" text-anchor="middle" fill="#555" font-style="italic">«external system»</text>
+<text x="1380.0" y="926" font-size="13.5" font-weight="700" text-anchor="middle" fill="#1a1a1a">Provedor SMS / E-mail</text>
+<text x="1380.0" y="943" font-size="11" font-weight="400" text-anchor="middle" fill="#555">código de login, avisos</text>
+<path d="M150,174 L502,219" fill="none" stroke="#1e6fd9" stroke-width="2" marker-end="url(#a-blue)"/>
+<path d="M520,174 L518,219" fill="none" stroke="#1e6fd9" stroke-width="2" marker-end="url(#a-blue)"/>
+<path d="M880,174 L518,219" fill="none" stroke="#1e6fd9" stroke-width="2" marker-end="url(#a-blue)"/>
+<path d="M300,174 L1262,219" fill="none" stroke="#7b3fe4" stroke-width="2" marker-end="url(#a-purple)"/>
+<path d="M690,174 L1262,219" fill="none" stroke="#7b3fe4" stroke-width="2" marker-end="url(#a-purple)"/>
+<path d="M1060,174 L1262,219" fill="none" stroke="#7b3fe4" stroke-width="2" marker-end="url(#a-purple)"/>
+<path d="M940,545 L1058,545" fill="none" stroke="#e67e22" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#a-orange)"/>
+<rect x="972.44" y="527" width="53.120000000000005" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="999" y="538" font-size="11" font-weight="600" text-anchor="middle" fill="#e67e22">publica</text>
+<path d="M1200,510 L1200,452" fill="none" stroke="#e67e22" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#a-orange)"/>
+<rect x="1210" y="475" width="102.4" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1215" y="486" font-size="11" font-weight="600" text-anchor="start" fill="#e67e22">fila-tempo-real</text>
+<path d="M1200,610 L1200,668" fill="none" stroke="#e67e22" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#a-orange)"/>
+<rect x="1210" y="633" width="114.72000000000001" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1215" y="644" font-size="11" font-weight="600" text-anchor="start" fill="#e67e22">fila-notificacoes</text>
+<path d="M200,690 L200,818" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="173.44" y="754" width="53.120000000000005" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="200" y="765" font-size="11" font-weight="600" text-anchor="middle" fill="#616161">SQL/TLS</text>
+<path d="M515,690 L515,818" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="448.4" y="754" width="133.20000000000002" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="515" y="765" font-size="11" font-weight="600" text-anchor="middle" fill="#616161">HTTPS (URL assinada)</text>
+<path d="M820,690 L820,818" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="781.12" y="754" width="77.76" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="820" y="765" font-size="11" font-weight="600" text-anchor="middle" fill="#616161">cache · GEO</text>
+<path d="M1060,420 L1010,420 L1010,876 L954,876" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="964.96" y="779" width="90.08000000000001" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1010" y="790" font-size="11" font-weight="600" text-anchor="middle" fill="#616161">GEO + pub/sub</text>
+<path d="M370,690 L370,1008" fill="none" stroke="#212121" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)" marker-start="url(#a-gray)"/>
+<rect x="306.48" y="964" width="127.04" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="370" y="975" font-size="11" font-weight="600" text-anchor="middle" fill="#212121">HTTPS · webhook Pix</text>
+<path d="M670,690 L670,1008" fill="none" stroke="#212121" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+<rect x="649.6" y="964" width="40.800000000000004" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="670" y="975" font-size="11" font-weight="600" text-anchor="middle" fill="#212121">HTTPS</text>
+<path d="M1160,810 L1160,888" fill="none" stroke="#212121" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+<path d="M1380,810 L1380,888" fill="none" stroke="#212121" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+<rect x="1249.6" y="844" width="40.800000000000004" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1270" y="855" font-size="11" font-weight="600" text-anchor="middle" fill="#212121">HTTPS</text>
+<text x="770" y="1132" font-size="12" font-weight="400" text-anchor="middle" fill="#777" font-style="italic">Cada componente deste diagrama aparece num nó do Diagrama de Implantação (ver tabela de mapeamento no README).</text>
+</svg>

@@ -1,0 +1,238 @@
+<svg viewBox="0 0 1720 1200" width="1720" height="1200" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<defs><marker id="a-blue" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#1e6fd9"/></marker><marker id="a-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#7b3fe4"/></marker><marker id="a-orange" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#e67e22"/></marker><marker id="a-gray" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#616161"/></marker><marker id="a-green" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#2e7d32"/></marker><marker id="a-red" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto-start-reverse"><path d="M0,0 L10,4 L0,8 z" fill="#c62828"/></marker><filter id="sh" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-opacity="0.12"/></filter></defs>
+<rect x="0" y="0" width="1720" height="1200" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+<text x="860.0" y="38" font-size="24" font-weight="700" text-anchor="middle" fill="#1a1a1a">RangoJá — Diagrama de Implantação (UML)</text>
+<text x="860.0" y="62" font-size="13" font-weight="400" text-anchor="middle" fill="#666">Como os componentes são distribuídos na infraestrutura: dispositivos, nuvem AWS (2 zonas de disponibilidade) e serviços externos</text>
+<g filter="url(#sh)"><path d="M40,150 L52,138 L322,138 L322,256 L310,268 Z" fill="#37474f" fill-opacity="0.18" stroke="#37474f" stroke-width="1.6"/><line x1="310" y1="150" x2="322" y2="138" stroke="#37474f" stroke-width="1.6"/><rect x="40" y="150" width="270" height="118" fill="#f4f6f7" stroke="#37474f" stroke-width="1.8"/></g>
+<text x="50" y="168" font-size="10.5" font-weight="400" text-anchor="start" fill="#37474f" font-style="italic">«device»</text>
+<text x="50" y="186" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">Smartphone do Cliente</text>
+<rect x="55" y="195" width="240" height="60" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M275,201 L284,201 L288,205 L288,217 L275,217 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M284,201 L284,205 L288,205" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="63" y="210" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="63" y="226" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">app-cliente</text>
+<text x="63" y="241.0" font-size="10.5" font-weight="400" text-anchor="start" fill="#555">Android (.aab) e iOS (.ipa)</text>
+<g filter="url(#sh)"><path d="M40,318 L52,306 L322,306 L322,424 L310,436 Z" fill="#37474f" fill-opacity="0.18" stroke="#37474f" stroke-width="1.6"/><line x1="310" y1="318" x2="322" y2="306" stroke="#37474f" stroke-width="1.6"/><rect x="40" y="318" width="270" height="118" fill="#f4f6f7" stroke="#37474f" stroke-width="1.8"/></g>
+<text x="50" y="336" font-size="10.5" font-weight="400" text-anchor="start" fill="#37474f" font-style="italic">«device»</text>
+<text x="50" y="354" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">Smartphone do Entregador</text>
+<rect x="55" y="363" width="240" height="60" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M275,369 L284,369 L288,373 L288,385 L275,385 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M284,369 L284,373 L288,373" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="63" y="378" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="63" y="394" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">app-entregador</text>
+<text x="63" y="409.0" font-size="10.5" font-weight="400" text-anchor="start" fill="#555">Android (.aab)</text>
+<g filter="url(#sh)"><path d="M40,486 L52,474 L322,474 L322,670 L310,682 Z" fill="#37474f" fill-opacity="0.18" stroke="#37474f" stroke-width="1.6"/><line x1="310" y1="486" x2="322" y2="474" stroke="#37474f" stroke-width="1.6"/><rect x="40" y="486" width="270" height="196" fill="#f4f6f7" stroke="#37474f" stroke-width="1.8"/></g>
+<text x="50" y="504" font-size="10.5" font-weight="400" text-anchor="start" fill="#37474f" font-style="italic">«device»</text>
+<text x="50" y="522" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">Tablet / PC do Restaurante</text>
+<g filter="url(#sh)"><path d="M55,538 L63,530 L301,530 L301,662 L293,670 Z" fill="#37474f" fill-opacity="0.18" stroke="#37474f" stroke-width="1.6"/><line x1="293" y1="538" x2="301" y2="530" stroke="#37474f" stroke-width="1.6"/><rect x="55" y="538" width="238" height="132" fill="#ffffff" stroke="#37474f" stroke-width="1.8"/></g>
+<text x="65" y="556" font-size="10.5" font-weight="400" text-anchor="start" fill="#37474f" font-style="italic">«executionEnvironment»</text>
+<text x="65" y="574" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Navegador web</text>
+<rect x="67" y="590" width="214" height="64" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M261,596 L270,596 L274,600 L274,612 L261,612 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M270,596 L270,600 L274,600" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="75" y="605" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="75" y="621" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">painel-restaurante</text>
+<text x="75" y="636.0" font-size="10.5" font-weight="400" text-anchor="start" fill="#555">SPA carregada do CloudFront</text>
+<rect x="30" y="730" width="300" height="250" rx="6" fill="#fafafa" stroke="#ddd" stroke-width="1.5"/>
+<text x="44" y="752" font-size="12" font-weight="700" text-anchor="start" fill="#333">Legenda</text>
+<g filter="url(#sh)"><path d="M48,775 L55,768 L95,768 L95,794 L88,801 Z" fill="#37474f" fill-opacity="0.18" stroke="#37474f" stroke-width="1.6"/><line x1="88" y1="775" x2="95" y2="768" stroke="#37474f" stroke-width="1.6"/><rect x="48" y="775" width="40" height="26" fill="#f4f6f7" stroke="#37474f" stroke-width="1.8"/></g>
+<text x="58" y="793" font-size="10.5" font-weight="400" text-anchor="start" fill="#37474f" font-style="italic"></text>
+<text x="58" y="811" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a"></text>
+<text x="100" y="792" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Nó: «device», «node», serviço</text>
+<rect x="48" y="815" width="40" height="26" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M68,821 L77,821 L81,825 L81,837 L68,837 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M77,821 L77,825 L81,825" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="56" y="830" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic"></text>
+<text x="56" y="846" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a"></text>
+<text x="100" y="832" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">«artifact» implantado no nó</text>
+<rect x="48" y="855" width="40" height="24" rx="4" fill="none" stroke="#1e6fd9" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="100" y="871" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Zona de disponibilidade (AZ)</text>
+<path d="M48,900 L88,900" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<text x="100" y="904" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Caminho de comunicação</text>
+<path d="M48,925 L88,925" fill="none" stroke="#424242" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+<text x="100" y="929" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Comunicação com sistema externo</text>
+<path d="M48,950 L88,950" fill="none" stroke="#7b3fe4" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#a-purple)"/>
+<text x="100" y="954" font-size="11.5" font-weight="400" text-anchor="start" fill="#333">Replicação de dados</text>
+<rect x="30" y="1000" width="300" height="150" rx="6" fill="#eef5fd" stroke="#b6d3f5" stroke-width="1.5"/>
+<text x="44" y="1022" font-size="12" font-weight="700" text-anchor="start" fill="#1e4f8f">Escala automática (ECS)</text>
+<text x="44" y="1043" font-size="11.5" font-weight="400" text-anchor="start" fill="#1e4f8f">Mínimo 1 tarefa por AZ por serviço.</text>
+<text x="44" y="1062" font-size="11.5" font-weight="400" text-anchor="start" fill="#1e4f8f">api-core: CPU &gt; 60% ou latência p95.</text>
+<text x="44" y="1081" font-size="11.5" font-weight="400" text-anchor="start" fill="#1e4f8f">tempo-real: nº de conexões abertas.</text>
+<text x="44" y="1100" font-size="11.5" font-weight="400" text-anchor="start" fill="#1e4f8f">worker: tamanho da fila SQS.</text>
+<text x="44" y="1119" font-size="11.5" font-weight="400" text-anchor="start" fill="#1e4f8f">Teto inicial: 8 tarefas por serviço.</text>
+<rect x="380" y="95" width="1005" height="1060" rx="14" fill="#fffbf3" stroke="#d97706" stroke-width="2"/>
+<text x="398" y="122" font-size="16" font-weight="700" text-anchor="start" fill="#d97706">«cloud» AWS — Região sa-east-1 (São Paulo)</text>
+<g filter="url(#sh)"><path d="M410,165 L422,153 L772,153 L772,237 L760,249 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="760" y1="165" x2="772" y2="153" stroke="#b45309" stroke-width="1.6"/><rect x="410" y="165" width="350" height="84" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="420" y="183" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«service»</text>
+<text x="420" y="201" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">CloudFront (CDN) + AWS WAF</text>
+<text x="420" y="223.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Entrada única: TLS, cache e regras anti-abuso.</text>
+<text x="420" y="238.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">/api/* e /ws/* → ALB · demais rotas → S3</text>
+<g filter="url(#sh)"><path d="M800,165 L812,153 L1132,153 L1132,253 L1120,265 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="1120" y1="165" x2="1132" y2="153" stroke="#b45309" stroke-width="1.6"/><rect x="800" y="165" width="320" height="100" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="810" y="183" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«service»</text>
+<text x="810" y="201" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">Amazon S3</text>
+<rect x="812" y="207" width="296" height="50" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M1088,213 L1097,213 L1101,217 L1101,229 L1088,229 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M1097,213 L1097,217 L1101,217" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="820" y="222" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="820" y="238" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">painel-restaurante/ · fotos/</text>
+<g filter="url(#sh)"><path d="M1160,165 L1172,153 L1367,153 L1367,237 L1355,249 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="1355" y1="165" x2="1367" y2="153" stroke="#b45309" stroke-width="1.6"/><rect x="1160" y="165" width="195" height="84" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="1170" y="183" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«service»</text>
+<text x="1170" y="201" font-size="14" font-weight="700" text-anchor="start" fill="#1a1a1a">Route 53</text>
+<text x="1170" y="223.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">DNS de api., ws. e</text>
+<text x="1170" y="238.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">painel.rangoja</text>
+<rect x="400" y="295" width="965" height="645" rx="10" fill="#ffffff" stroke="#2e7d32" stroke-width="1.8" stroke-dasharray="8,5"/>
+<text x="415" y="318" font-size="13" font-weight="700" text-anchor="start" fill="#2e7d32">VPC 10.0.0.0/16 — rede privada do RangoJá</text>
+<g filter="url(#sh)"><path d="M430,350 L442,338 L1002,338 L1002,390 L990,402 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="990" y1="350" x2="1002" y2="338" stroke="#b45309" stroke-width="1.6"/><rect x="430" y="350" width="560" height="52" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="440" y="368" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«node» sub-redes públicas (2 AZs)</text>
+<text x="440" y="386" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Application Load Balancer (ALB)</text>
+<g filter="url(#sh)"><path d="M1030,350 L1042,338 L1347,338 L1347,390 L1335,402 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="1335" y1="350" x2="1347" y2="338" stroke="#b45309" stroke-width="1.6"/><rect x="1030" y="350" width="305" height="52" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="1040" y="368" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«node» sub-redes públicas</text>
+<text x="1040" y="386" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">NAT Gateway (saída à internet)</text>
+<rect x="420" y="430" width="455" height="470" rx="8" fill="none" stroke="#1e6fd9" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="432" y="450" font-size="12.5" font-weight="700" text-anchor="start" fill="#1e6fd9">Zona de disponibilidade sa-east-1a</text>
+<g filter="url(#sh)"><path d="M435,478 L447,466 L869,466 L869,694 L857,706 Z" fill="#1e6fd9" fill-opacity="0.18" stroke="#1e6fd9" stroke-width="1.6"/><line x1="857" y1="478" x2="869" y2="466" stroke="#1e6fd9" stroke-width="1.6"/><rect x="435" y="478" width="422" height="228" fill="#f3f8fe" stroke="#1e6fd9" stroke-width="1.8"/></g>
+<text x="445" y="496" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«executionEnvironment» sub-rede privada</text>
+<text x="445" y="514" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Amazon ECS Fargate</text>
+<rect x="450" y="522" width="392" height="54" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M822,528 L831,528 L835,532 L835,544 L822,544 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M831,528 L831,532 L835,532" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="458" y="537" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="458" y="553" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">api-core</text>
+<text x="458" y="568.0" font-size="10.5" font-weight="400" text-anchor="start" fill="#555">contêiner Docker · API Core (8 módulos)</text>
+<rect x="450" y="582" width="392" height="54" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M822,588 L831,588 L835,592 L835,604 L822,604 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M831,588 L831,592 L835,592" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="458" y="597" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="458" y="613" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">tempo-real</text>
+<text x="458" y="628.0" font-size="10.5" font-weight="400" text-anchor="start" fill="#555">contêiner Docker · Serviço de Tempo Real</text>
+<rect x="450" y="642" width="392" height="54" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M822,648 L831,648 L835,652 L835,664 L822,664 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M831,648 L831,652 L835,652" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="458" y="657" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="458" y="673" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">worker-notificacoes</text>
+<text x="458" y="688.0" font-size="10.5" font-weight="400" text-anchor="start" fill="#555">contêiner Docker · Worker de Notificações</text>
+<g filter="url(#sh)"><path d="M435,752 L447,740 L647,740 L647,875 L635,887 Z" fill="#2e7d32" fill-opacity="0.18" stroke="#2e7d32" stroke-width="1.6"/><line x1="635" y1="752" x2="647" y2="740" stroke="#2e7d32" stroke-width="1.6"/><rect x="435" y="752" width="200" height="135" fill="#f1f8f1" stroke="#2e7d32" stroke-width="1.8"/></g>
+<text x="445" y="770" font-size="10.5" font-weight="400" text-anchor="start" fill="#2e7d32" font-style="italic">«node» Amazon RDS</text>
+<text x="445" y="788" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">PostgreSQL 16</text>
+<text x="445" y="810.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Primário</text>
+<text x="445" y="825.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">(leitura e escrita)</text>
+<text x="445" y="840.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">+ PostGIS</text>
+<text x="445" y="856.2" font-size="11" font-weight="400" text-anchor="start" fill="#444">backup diário, 7 dias</text>
+<g filter="url(#sh)"><path d="M657,752 L669,740 L869,740 L869,875 L857,887 Z" fill="#2e7d32" fill-opacity="0.18" stroke="#2e7d32" stroke-width="1.6"/><line x1="857" y1="752" x2="869" y2="740" stroke="#2e7d32" stroke-width="1.6"/><rect x="657" y="752" width="200" height="135" fill="#f1f8f1" stroke="#2e7d32" stroke-width="1.8"/></g>
+<text x="667" y="770" font-size="10.5" font-weight="400" text-anchor="start" fill="#2e7d32" font-style="italic">«node» ElastiCache</text>
+<text x="667" y="788" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Redis 7</text>
+<text x="667" y="810.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Primário</text>
+<text x="667" y="825.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">cache, GEO, pub/sub</text>
+<rect x="890" y="430" width="455" height="470" rx="8" fill="none" stroke="#1e6fd9" stroke-width="1.5" stroke-dasharray="6,4"/>
+<text x="902" y="450" font-size="12.5" font-weight="700" text-anchor="start" fill="#1e6fd9">Zona de disponibilidade sa-east-1b</text>
+<g filter="url(#sh)"><path d="M905,478 L917,466 L1339,466 L1339,694 L1327,706 Z" fill="#1e6fd9" fill-opacity="0.18" stroke="#1e6fd9" stroke-width="1.6"/><line x1="1327" y1="478" x2="1339" y2="466" stroke="#1e6fd9" stroke-width="1.6"/><rect x="905" y="478" width="422" height="228" fill="#f3f8fe" stroke="#1e6fd9" stroke-width="1.8"/></g>
+<text x="915" y="496" font-size="10.5" font-weight="400" text-anchor="start" fill="#1e6fd9" font-style="italic">«executionEnvironment» sub-rede privada</text>
+<text x="915" y="514" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Amazon ECS Fargate</text>
+<rect x="920" y="522" width="392" height="54" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M1292,528 L1301,528 L1305,532 L1305,544 L1292,544 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M1301,528 L1301,532 L1305,532" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="928" y="537" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="928" y="553" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">api-core</text>
+<text x="928" y="568.0" font-size="10.5" font-weight="400" text-anchor="start" fill="#555">contêiner Docker · API Core (8 módulos)</text>
+<rect x="920" y="582" width="392" height="54" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M1292,588 L1301,588 L1305,592 L1305,604 L1292,604 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M1301,588 L1301,592 L1305,592" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="928" y="597" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="928" y="613" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">tempo-real</text>
+<text x="928" y="628.0" font-size="10.5" font-weight="400" text-anchor="start" fill="#555">contêiner Docker · Serviço de Tempo Real</text>
+<rect x="920" y="642" width="392" height="54" rx="3" fill="#ffffff" stroke="#424242" stroke-width="1.4"/>
+<path d="M1292,648 L1301,648 L1305,652 L1305,664 L1292,664 Z" fill="#fff" stroke="#424242" stroke-width="1.2"/><path d="M1301,648 L1301,652 L1305,652" fill="none" stroke="#424242" stroke-width="1.2"/>
+<text x="928" y="657" font-size="9.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«artifact»</text>
+<text x="928" y="673" font-size="12.5" font-weight="700" text-anchor="start" fill="#1a1a1a">worker-notificacoes</text>
+<text x="928" y="688.0" font-size="10.5" font-weight="400" text-anchor="start" fill="#555">contêiner Docker · Worker de Notificações</text>
+<g filter="url(#sh)"><path d="M905,752 L917,740 L1117,740 L1117,875 L1105,887 Z" fill="#2e7d32" fill-opacity="0.18" stroke="#2e7d32" stroke-width="1.6"/><line x1="1105" y1="752" x2="1117" y2="740" stroke="#2e7d32" stroke-width="1.6"/><rect x="905" y="752" width="200" height="135" fill="#f1f8f1" stroke="#2e7d32" stroke-width="1.8"/></g>
+<text x="915" y="770" font-size="10.5" font-weight="400" text-anchor="start" fill="#2e7d32" font-style="italic">«node» Amazon RDS</text>
+<text x="915" y="788" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">PostgreSQL 16</text>
+<text x="915" y="810.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Standby síncrono</text>
+<text x="915" y="825.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">(assume em failover)</text>
+<text x="915" y="840.8" font-size="11" font-weight="400" text-anchor="start" fill="#444">não recebe tráfego</text>
+<text x="915" y="856.2" font-size="11" font-weight="400" text-anchor="start" fill="#444">em operação normal</text>
+<g filter="url(#sh)"><path d="M1127,752 L1139,740 L1339,740 L1339,875 L1327,887 Z" fill="#2e7d32" fill-opacity="0.18" stroke="#2e7d32" stroke-width="1.6"/><line x1="1327" y1="752" x2="1339" y2="740" stroke="#2e7d32" stroke-width="1.6"/><rect x="1127" y="752" width="200" height="135" fill="#f1f8f1" stroke="#2e7d32" stroke-width="1.8"/></g>
+<text x="1137" y="770" font-size="10.5" font-weight="400" text-anchor="start" fill="#2e7d32" font-style="italic">«node» ElastiCache</text>
+<text x="1137" y="788" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Redis 7</text>
+<text x="1137" y="810.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">Réplica</text>
+<text x="1137" y="825.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">(promovida em falha)</text>
+<g filter="url(#sh)"><path d="M405,985 L417,973 L593,973 L593,1065 L581,1077 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="581" y1="985" x2="593" y2="973" stroke="#b45309" stroke-width="1.6"/><rect x="405" y="985" width="176" height="92" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="415" y="1003" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«service»</text>
+<text x="415" y="1021" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">SNS + SQS</text>
+<text x="415" y="1041.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">tópico eventos-pedido</text>
+<text x="415" y="1056.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">filas por consumidor + DLQ</text>
+<g filter="url(#sh)"><path d="M596,985 L608,973 L784,973 L784,1065 L772,1077 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="772" y1="985" x2="784" y2="973" stroke="#b45309" stroke-width="1.6"/><rect x="596" y="985" width="176" height="92" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="606" y="1003" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«service»</text>
+<text x="606" y="1021" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">EventBridge Scheduler</text>
+<text x="606" y="1041.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">dispara a tarefa ECS</text>
+<text x="606" y="1056.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">job-repasse (seg., 3h)</text>
+<g filter="url(#sh)"><path d="M787,985 L799,973 L975,973 L975,1065 L963,1077 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="963" y1="985" x2="975" y2="973" stroke="#b45309" stroke-width="1.6"/><rect x="787" y="985" width="176" height="92" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="797" y="1003" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«service»</text>
+<text x="797" y="1021" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Secrets Manager</text>
+<text x="797" y="1041.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">chaves do gateway e</text>
+<text x="797" y="1056.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">senhas do banco</text>
+<g filter="url(#sh)"><path d="M978,985 L990,973 L1166,973 L1166,1065 L1154,1077 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="1154" y1="985" x2="1166" y2="973" stroke="#b45309" stroke-width="1.6"/><rect x="978" y="985" width="176" height="92" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="988" y="1003" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«service»</text>
+<text x="988" y="1021" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">CloudWatch</text>
+<text x="988" y="1041.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">logs, métricas e</text>
+<text x="988" y="1056.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">alarmes</text>
+<g filter="url(#sh)"><path d="M1169,985 L1181,973 L1357,973 L1357,1065 L1345,1077 Z" fill="#b45309" fill-opacity="0.18" stroke="#b45309" stroke-width="1.6"/><line x1="1345" y1="985" x2="1357" y2="973" stroke="#b45309" stroke-width="1.6"/><rect x="1169" y="985" width="176" height="92" fill="#ffffff" stroke="#b45309" stroke-width="1.8"/></g>
+<text x="1179" y="1003" font-size="10.5" font-weight="400" text-anchor="start" fill="#b45309" font-style="italic">«service»</text>
+<text x="1179" y="1021" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Amazon ECR</text>
+<text x="1179" y="1041.0" font-size="11" font-weight="400" text-anchor="start" fill="#444">imagens Docker</text>
+<text x="1179" y="1056.4" font-size="11" font-weight="400" text-anchor="start" fill="#444">versionadas</text>
+<text x="398" y="1110" font-size="11.5" font-weight="400" text-anchor="start" fill="#6b4a12" font-style="italic">Todas as tarefas ECS leem segredos no Secrets Manager, enviam logs ao CloudWatch e baixam imagens do ECR.</text>
+<text x="398" y="1130" font-size="11.5" font-weight="400" text-anchor="start" fill="#6b4a12" font-style="italic">Tudo fica na região sa-east-1 (dados no Brasil). Homologação: cópia reduzida em 1 AZ, não desenhada.</text>
+<g filter="url(#sh)"><path d="M1425,175 L1437,163 L1702,163 L1702,241 L1690,253 Z" fill="#424242" fill-opacity="0.18" stroke="#424242" stroke-width="1.6"/><line x1="1690" y1="175" x2="1702" y2="163" stroke="#424242" stroke-width="1.6"/><rect x="1425" y="175" width="265" height="78" fill="#f5f5f5" stroke="#424242" stroke-width="1.8"/></g>
+<text x="1435" y="193" font-size="10.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«external system»</text>
+<text x="1435" y="211" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Gateway de Pagamento</text>
+<text x="1435" y="233" font-size="11" font-weight="400" text-anchor="start" fill="#555">cartão tokenizado e Pix</text>
+<g filter="url(#sh)"><path d="M1425,287 L1437,275 L1702,275 L1702,353 L1690,365 Z" fill="#424242" fill-opacity="0.18" stroke="#424242" stroke-width="1.6"/><line x1="1690" y1="287" x2="1702" y2="275" stroke="#424242" stroke-width="1.6"/><rect x="1425" y="287" width="265" height="78" fill="#f5f5f5" stroke="#424242" stroke-width="1.8"/></g>
+<text x="1435" y="305" font-size="10.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«external system»</text>
+<text x="1435" y="323" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Plataforma de Mapas</text>
+<text x="1435" y="345" font-size="11" font-weight="400" text-anchor="start" fill="#555">geocodificação, rota e ETA</text>
+<g filter="url(#sh)"><path d="M1425,399 L1437,387 L1702,387 L1702,465 L1690,477 Z" fill="#424242" fill-opacity="0.18" stroke="#424242" stroke-width="1.6"/><line x1="1690" y1="399" x2="1702" y2="387" stroke="#424242" stroke-width="1.6"/><rect x="1425" y="399" width="265" height="78" fill="#f5f5f5" stroke="#424242" stroke-width="1.8"/></g>
+<text x="1435" y="417" font-size="10.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«external system»</text>
+<text x="1435" y="435" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Push FCM / APNs</text>
+<text x="1435" y="457" font-size="11" font-weight="400" text-anchor="start" fill="#555">notificações Android e iOS</text>
+<g filter="url(#sh)"><path d="M1425,511 L1437,499 L1702,499 L1702,577 L1690,589 Z" fill="#424242" fill-opacity="0.18" stroke="#424242" stroke-width="1.6"/><line x1="1690" y1="511" x2="1702" y2="499" stroke="#424242" stroke-width="1.6"/><rect x="1425" y="511" width="265" height="78" fill="#f5f5f5" stroke="#424242" stroke-width="1.8"/></g>
+<text x="1435" y="529" font-size="10.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«external system»</text>
+<text x="1435" y="547" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">Provedor SMS / E-mail</text>
+<text x="1435" y="569" font-size="11" font-weight="400" text-anchor="start" fill="#555">código de login e avisos</text>
+<g filter="url(#sh)"><path d="M1425,985 L1437,973 L1702,973 L1702,1065 L1690,1077 Z" fill="#424242" fill-opacity="0.18" stroke="#424242" stroke-width="1.6"/><line x1="1690" y1="985" x2="1702" y2="973" stroke="#424242" stroke-width="1.6"/><rect x="1425" y="985" width="265" height="92" fill="#f5f5f5" stroke="#424242" stroke-width="1.8"/></g>
+<text x="1435" y="1003" font-size="10.5" font-weight="400" text-anchor="start" fill="#424242" font-style="italic">«external system»</text>
+<text x="1435" y="1021" font-size="13" font-weight="700" text-anchor="start" fill="#1a1a1a">GitHub Actions (CI/CD)</text>
+<text x="1435" y="1041.0" font-size="11" font-weight="400" text-anchor="start" fill="#555">testa, gera a imagem, publica no</text>
+<text x="1435" y="1056.4" font-size="11" font-weight="400" text-anchor="start" fill="#555">ECR e atualiza o serviço ECS</text>
+<path d="M310,225 L408,215" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<path d="M310,393 L408,215" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<path d="M310,625 L408,215" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="316.12" y="289" width="77.76" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="355" y="300" font-size="11" font-weight="600" text-anchor="middle" fill="#616161">HTTPS / WSS</text>
+<path d="M760,215 L798,215" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<path d="M585,249 L585,348" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="524.56" y="269" width="120.88000000000001" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="585" y="280" font-size="11" font-weight="600" text-anchor="middle" fill="#616161">/api · /ws (HTTPS)</text>
+<path d="M650,402 L650,476" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<path d="M985,402 L985,418 L1300,418 L1300,476" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="730.3199999999999" y="414" width="139.36" height="17" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="800" y="425" font-size="11" font-weight="600" text-anchor="middle" fill="#616161">HTTP 8080 · WebSocket</text>
+<path d="M530,706 L530,750" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<path d="M760,706 L760,750" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="590.02" y="726.5" width="109.96000000000001" height="16.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="645" y="737" font-size="10.5" font-weight="600" text-anchor="middle" fill="#616161">SQL · Redis (TLS)</text>
+<path d="M1000,706 L1000,716 L560,716 L560,750" fill="none" stroke="#616161" stroke-width="1.8" stroke-dasharray="2,3" marker-end="url(#a-gray)"/>
+<rect x="1043.26" y="726.5" width="133.48000000000002" height="16.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1110" y="737" font-size="10.5" font-weight="600" text-anchor="middle" fill="#616161">AZ-b usa os primários</text>
+<path d="M530,887 L530,918 L1000,918 L1000,889" fill="none" stroke="#7b3fe4" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#a-purple)"/>
+<rect x="671.8" y="911.5" width="186.4" height="16.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="765" y="922" font-size="10.5" font-weight="600" text-anchor="middle" fill="#7b3fe4">replicação síncrona (Multi-AZ)</text>
+<path d="M752,887 L752,908 L1222,908 L1222,889" fill="none" stroke="#7b3fe4" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#a-purple)"/>
+<path d="M1335,376 L1423,214" fill="none" stroke="#424242" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+<path d="M1335,376 L1423,326" fill="none" stroke="#424242" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+<path d="M1335,376 L1423,438" fill="none" stroke="#424242" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+<path d="M1335,376 L1423,550" fill="none" stroke="#424242" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+<rect x="1333.84" y="441.5" width="92.32000000000001" height="16.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1380" y="452" font-size="10.5" font-weight="600" text-anchor="middle" fill="#424242">HTTPS de saída</text>
+<path d="M1425,180 L1400,180 L1400,142 L700,142 L700,152" fill="none" stroke="#424242" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+<rect x="935.04" y="135.5" width="209.92000000000002" height="16.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="1040" y="146" font-size="10.5" font-weight="600" text-anchor="middle" fill="#424242">webhook de confirmação Pix (HTTPS)</text>
+<path d="M490,940 L490,972" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="505.02" y="950.5" width="109.96000000000001" height="16.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="560" y="961" font-size="10.5" font-weight="600" text-anchor="middle" fill="#616161">publica / consome</text>
+<path d="M680,972 L680,942" fill="none" stroke="#616161" stroke-width="1.8" marker-end="url(#a-gray)"/>
+<rect x="719.42" y="950.5" width="51.160000000000004" height="16.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+<text x="745" y="961" font-size="10.5" font-weight="600" text-anchor="middle" fill="#616161">RunTask</text>
+<path d="M1425,1030 L1363,1030" fill="none" stroke="#424242" stroke-width="1.8" stroke-dasharray="3,4" marker-end="url(#a-gray)"/>
+</svg>
