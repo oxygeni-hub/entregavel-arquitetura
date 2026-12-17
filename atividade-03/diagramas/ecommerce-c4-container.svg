@@ -1,0 +1,249 @@
+<svg viewBox="0 0 1200 950" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#555"/>
+    </marker>
+    <marker id="arr-async" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#C0652A"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="116%">
+      <feDropShadow dx="1" dy="2" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="grad-person" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B4F8A"/>
+      <stop offset="100%" stop-color="#073D6B"/>
+    </linearGradient>
+    <linearGradient id="grad-container" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A9AE1"/>
+      <stop offset="100%" stop-color="#3878B5"/>
+    </linearGradient>
+    <linearGradient id="grad-db" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3878B5"/>
+      <stop offset="100%" stop-color="#2C5F8F"/>
+    </linearGradient>
+    <linearGradient id="grad-broker" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8862F"/>
+      <stop offset="100%" stop-color="#C0652A"/>
+    </linearGradient>
+    <linearGradient id="grad-ext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8E8E8E"/>
+      <stop offset="100%" stop-color="#6E6E6E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="950" fill="#FAFBFC"/>
+
+  <!-- Title -->
+  <text x="490" y="30" font-size="17" font-weight="700" fill="#1a1a1a" letter-spacing="0.3">E-commerce — Diagrama C4 (Container)</text>
+  <text x="490" y="48" font-size="11" fill="#888" letter-spacing="0.2">Nível 2 do C4 Model — visão de containers dentro do sistema</text>
+
+  <!-- ══════════ PERSON ══════════ -->
+  <g filter="url(#shadow)">
+    <rect x="410" y="68" width="200" height="68" rx="10" fill="url(#grad-person)"/>
+  </g>
+  <!-- Person icon -->
+  <circle cx="440" cy="94" r="10" fill="none" stroke="#ADC9E0" stroke-width="1.5"/>
+  <line x1="440" y1="104" x2="440" y2="116" stroke="#ADC9E0" stroke-width="1.5"/>
+  <line x1="432" y1="110" x2="448" y2="110" stroke="#ADC9E0" stroke-width="1.5"/>
+  <!-- Person text -->
+  <text x="460" y="98" fill="#fff" font-size="14" font-weight="700">Cliente</text>
+  <text x="460" y="114" fill="#ADC9E0" font-size="9">[Pessoa] Navega e compra produtos</text>
+
+  <!-- ══════════ SYSTEM BOUNDARY ══════════ -->
+  <rect x="20" y="165" width="940" height="745" rx="12" fill="none" stroke="#B0B8C4" stroke-width="1.8" stroke-dasharray="10,5"/>
+  <text x="36" y="186" font-size="12" fill="#6B7785" font-weight="600" letter-spacing="0.5">PLATAFORMA E-COMMERCE</text>
+  <text x="251" y="186" font-size="10" fill="#A0A8B0">[Sistema]</text>
+
+  <!-- ══════════ API GATEWAY ══════════ -->
+  <g filter="url(#shadow)">
+    <rect x="370" y="208" width="240" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="490" y="233" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">API Gateway</text>
+  <text x="490" y="250" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Kong / NGINX]</text>
+
+  <!-- ══════════ SERVICES ══════════ -->
+  <!-- Catálogo -->
+  <g filter="url(#shadow)">
+    <rect x="32" y="330" width="200" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="132" y="355" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Catálogo</text>
+  <text x="132" y="372" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Java / Spring Boot]</text>
+
+  <!-- Carrinho -->
+  <g filter="url(#shadow)">
+    <rect x="257" y="330" width="200" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="357" y="355" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Carrinho</text>
+  <text x="357" y="372" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Node.js / Express]</text>
+
+  <!-- Pagamento -->
+  <g filter="url(#shadow)">
+    <rect x="482" y="330" width="200" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="582" y="355" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Pagamento</text>
+  <text x="582" y="372" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Java / Spring Boot]</text>
+
+  <!-- Pedidos -->
+  <g filter="url(#shadow)">
+    <rect x="707" y="330" width="200" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="807" y="355" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Pedidos</text>
+  <text x="807" y="372" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Java / Spring Boot]</text>
+
+  <!-- ══════════ DATABASES ══════════ -->
+  <!-- Catálogo DB -->
+  <g filter="url(#shadow)">
+    <ellipse cx="132" cy="454" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="72" y="454" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="132" cy="486" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="132" cy="454" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="132" y="476" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">PostgreSQL</text>
+
+  <!-- Carrinho DB -->
+  <g filter="url(#shadow)">
+    <ellipse cx="357" cy="454" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="297" y="454" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="357" cy="486" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="357" cy="454" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="357" y="476" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">Redis</text>
+
+  <!-- Pagamento DB -->
+  <g filter="url(#shadow)">
+    <ellipse cx="582" cy="454" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="522" y="454" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="582" cy="486" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="582" cy="454" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="582" y="476" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">PostgreSQL</text>
+
+  <!-- Pedidos DB -->
+  <g filter="url(#shadow)">
+    <ellipse cx="807" cy="454" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="747" y="454" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="807" cy="486" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="807" cy="454" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="807" y="476" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">PostgreSQL</text>
+
+  <!-- ══════════ MESSAGE BROKER ══════════ -->
+  <g filter="url(#shadow)">
+    <rect x="320" y="548" width="300" height="58" rx="8" fill="url(#grad-broker)"/>
+  </g>
+  <text x="470" y="574" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Message Broker</text>
+  <text x="470" y="591" text-anchor="middle" fill="#F5D8BE" font-size="9">[Container: Apache Kafka]</text>
+
+  <!-- ══════════ ASYNC SERVICES ══════════ -->
+  <!-- Notificações -->
+  <g filter="url(#shadow)">
+    <rect x="90" y="670" width="230" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="205" y="695" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Notificações</text>
+  <text x="205" y="712" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Python / FastAPI]</text>
+
+  <!-- Recomendação -->
+  <g filter="url(#shadow)">
+    <rect x="590" y="670" width="230" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="705" y="695" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Recomendação</text>
+  <text x="705" y="712" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Python / ML Pipeline]</text>
+
+  <!-- Async DBs -->
+  <g filter="url(#shadow)">
+    <ellipse cx="205" cy="790" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="145" y="790" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="205" cy="822" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="205" cy="790" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="205" y="812" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">MongoDB</text>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="705" cy="790" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="645" y="790" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="705" cy="822" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="705" cy="790" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="705" y="812" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">Elasticsearch</text>
+
+  <!-- ══════════ EXTERNAL SYSTEMS ══════════ -->
+  <g filter="url(#shadow)">
+    <rect x="985" y="315" width="195" height="68" rx="10" fill="url(#grad-ext)"/>
+  </g>
+  <text x="1083" y="343" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Gateway de Pagamento</text>
+  <text x="1083" y="358" text-anchor="middle" fill="#D4D4D4" font-size="9">[Sistema Externo]</text>
+  <text x="1083" y="372" text-anchor="middle" fill="#D4D4D4" font-size="9">Stripe / PagSeguro</text>
+
+  <g filter="url(#shadow)">
+    <rect x="985" y="665" width="195" height="68" rx="10" fill="url(#grad-ext)"/>
+  </g>
+  <text x="1083" y="693" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Serviço de Email</text>
+  <text x="1083" y="708" text-anchor="middle" fill="#D4D4D4" font-size="9">[Sistema Externo]</text>
+  <text x="1083" y="722" text-anchor="middle" fill="#D4D4D4" font-size="9">SendGrid / SES</text>
+
+  <!-- ══════════ ARROWS ══════════ -->
+  <!-- Cliente → API Gateway -->
+  <line x1="510" y1="136" x2="490" y2="206" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="474" y="158" width="52" height="16" rx="3" fill="#FAFBFC" fill-opacity="0.9"/>
+  <text x="500" y="170" text-anchor="middle" font-size="9" fill="#555" font-weight="600">HTTPS</text>
+
+  <!-- API Gateway → Services -->
+  <line x1="425" y1="266" x2="180" y2="328" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="460" y1="266" x2="380" y2="328" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="520" y1="266" x2="560" y2="328" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="560" y1="266" x2="760" y2="328" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="260" y="295" font-size="8" fill="#888">REST</text>
+  <text x="410" y="295" font-size="8" fill="#888">REST</text>
+  <text x="540" y="295" font-size="8" fill="#888">REST</text>
+  <text x="670" y="295" font-size="8" fill="#888">REST</text>
+
+  <!-- Services → DBs -->
+  <line x1="132" y1="388" x2="132" y2="442" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="357" y1="388" x2="357" y2="442" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="582" y1="388" x2="582" y2="442" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="807" y1="388" x2="807" y2="442" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+
+  <!-- Pagamento → Kafka -->
+  <line x1="560" y1="388" x2="500" y2="546" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3" marker-end="url(#arr-async)"/>
+  <!-- Pedidos → Kafka -->
+  <line x1="790" y1="388" x2="570" y2="546" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3" marker-end="url(#arr-async)"/>
+  <text x="700" y="480" font-size="8" fill="#C0652A" font-weight="600">Publica eventos</text>
+
+  <!-- Kafka → Async services -->
+  <line x1="400" y1="606" x2="260" y2="668" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3" marker-end="url(#arr-async)"/>
+  <line x1="540" y1="606" x2="650" y2="668" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3" marker-end="url(#arr-async)"/>
+  <text x="290" y="638" font-size="8" fill="#C0652A" font-weight="600">Consome</text>
+  <text x="620" y="638" font-size="8" fill="#C0652A" font-weight="600">Consome</text>
+
+  <!-- Async services → DBs -->
+  <line x1="205" y1="728" x2="205" y2="778" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="705" y1="728" x2="705" y2="778" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+
+  <!-- Pagamento → Gateway externo -->
+  <line x1="682" y1="355" x2="983" y2="349" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="830" y="344" font-size="8" fill="#888">HTTPS</text>
+
+  <!-- Notificações → Email externo -->
+  <line x1="320" y1="699" x2="983" y2="699" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="650" y="692" font-size="8" fill="#888">SMTP / API</text>
+
+  <!-- ══════════ LEGEND ══════════ -->
+  <rect x="20" y="918" width="1160" height="28" rx="4" fill="#F0F2F5"/>
+  <rect x="32" y="924" width="14" height="14" rx="3" fill="url(#grad-person)"/>
+  <text x="52" y="935" font-size="9" fill="#555">Pessoa</text>
+  <rect x="110" y="924" width="14" height="14" rx="3" fill="url(#grad-container)"/>
+  <text x="130" y="935" font-size="9" fill="#555">Container</text>
+  <rect x="210" y="924" width="14" height="14" rx="3" fill="url(#grad-db)"/>
+  <text x="230" y="935" font-size="9" fill="#555">Banco de Dados</text>
+  <rect x="340" y="924" width="14" height="14" rx="3" fill="url(#grad-broker)"/>
+  <text x="360" y="935" font-size="9" fill="#555">Message Broker</text>
+  <rect x="470" y="924" width="14" height="14" rx="3" fill="url(#grad-ext)"/>
+  <text x="490" y="935" font-size="9" fill="#555">Sistema Externo</text>
+  <line x1="600" y1="931" x2="640" y2="931" stroke="#555" stroke-width="1.2"/>
+  <text x="648" y="935" font-size="9" fill="#555">Síncrono</text>
+  <line x1="720" y1="931" x2="760" y2="931" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3"/>
+  <text x="768" y="935" font-size="9" fill="#555">Assíncrono (eventos)</text>
+
+</svg>

@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Defesa Arquitetural — Apresentação</title>
+<style>
+  @page { size: landscape; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f0f0f0; }
+  .slide {
+    width: 960px; height: 540px; margin: 20px auto;
+    background: #fff; border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    padding: 50px 60px; position: relative; overflow: hidden;
+    page-break-after: always; display: flex; flex-direction: column;
+  }
+  @media print {
+    body { background: #fff; }
+    .slide { margin: 0; border-radius: 0; box-shadow: none; width: 100vw; height: 100vh; }
+  }
+  .slide-num { position: absolute; bottom: 20px; right: 30px; font-size: 12px; color: #bbb; }
+  .accent-bar { position: absolute; top: 0; left: 0; right: 0; height: 6px; }
+  h1 { font-size: 32px; font-weight: 700; color: #1a1a1a; margin-bottom: 10px; }
+  h2 { font-size: 26px; font-weight: 600; color: #333; margin-bottom: 16px; }
+  h3 { font-size: 18px; font-weight: 600; color: #555; margin-bottom: 8px; }
+  p, li { font-size: 16px; color: #444; line-height: 1.6; }
+  ul { padding-left: 24px; }
+  li { margin-bottom: 6px; }
+  .tag { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 13px; font-weight: 600; color: #fff; margin: 3px 4px; }
+  .center { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+  .two-col { display: flex; gap: 40px; flex: 1; align-items: flex-start; }
+  .three-col { display: flex; gap: 20px; flex: 1; align-items: flex-start; }
+  .col { flex: 1; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { background: #f5f5f5; padding: 8px 12px; text-align: left; font-weight: 600; border-bottom: 2px solid #ddd; }
+  td { padding: 8px 12px; border-bottom: 1px solid #eee; }
+  .highlight { background: #fff3e0; border-left: 4px solid #e67e22; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-top: 12px; }
+  .highlight-red { background: #fce4ec; border-left: 4px solid #e53935; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-top: 12px; }
+  .highlight-green { background: #e8f5e9; border-left: 4px solid #43a047; padding: 12px 16px; border-radius: 0 8px 8px 0; margin-top: 10px; }
+  .verdict { font-size: 22px; font-weight: 700; text-align: center; padding: 14px; border-radius: 10px; color: #fff; margin: 8px 0; }
+  .crisis-badge { display: inline-block; background: #e53935; color: #fff; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 12px; letter-spacing: 0.5px; vertical-align: middle; margin-left: 8px; }
+  .dim-badge { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin: 1px 2px; color: #fff; }
+  .alt-card { background: #f8f9fa; border: 1px solid #e0e0e0; border-radius: 8px; padding: 14px 16px; }
+  .alt-card h3 { font-size: 15px; margin-bottom: 6px; }
+  .alt-card p { font-size: 12px; margin-bottom: 0; }
+  .check { color: #43a047; font-weight: 700; }
+  .cross { color: #e53935; font-weight: 700; }
+  .warn { color: #e67e22; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: Capa -->
+<div class="slide center">
+  <div class="accent-bar" style="background: linear-gradient(90deg, #3498db, #2ecc71, #e67e22);"></div>
+  <h1 style="font-size: 36px; margin-bottom: 8px;">A Defesa Arquitetural</h1>
+  <p style="font-size: 20px; color: #666; margin-bottom: 6px;">Estudo de Caso — Parte 2</p>
+  <p style="font-size: 16px; color: #888; margin-bottom: 30px;">E-commerce · App Bancário · Jogo Multiplayer</p>
+  <p style="font-size: 14px; color: #999;">Arquitetura de Software — Oxygeni Hub</p>
+  <p style="font-size: 13px; color: #bbb; margin-top: 10px;">Matheus Vitor</p>
+  <span class="slide-num">1</span>
+</div>
+
+<!-- SLIDE 2: Requisitos Não-Funcionais e ISO 25010 -->
+<div class="slide">
+  <div class="accent-bar" style="background: #555;"></div>
+  <h2>Requisitos Não-Funcionais — Prioridades (ISO 25010)</h2>
+  <table style="margin-top: 8px; font-size: 13px;">
+    <tr>
+      <th></th>
+      <th style="color:#3498db">E-commerce</th>
+      <th style="color:#2ecc71">App Bancário</th>
+      <th style="color:#e67e22">Jogo Multiplayer</th>
+    </tr>
+    <tr>
+      <td><strong>Prioridade #1</strong></td>
+      <td>Eficiência de Desempenho<br><span style="font-size:11px;color:#888">(capacidade / elasticidade)</span></td>
+      <td>Segurança<br><span style="font-size:11px;color:#888">(confidencialidade, integridade)</span></td>
+      <td>Eficiência de Desempenho<br><span style="font-size:11px;color:#888">(tempo de resposta &lt;50ms)</span></td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade #2</strong></td>
+      <td>Confiabilidade<br><span style="font-size:11px;color:#888">(tolerância a falhas)</span></td>
+      <td>Confiabilidade<br><span style="font-size:11px;color:#888">(disponibilidade 24/7)</span></td>
+      <td>Confiabilidade<br><span style="font-size:11px;color:#888">(disponibilidade em partida)</span></td>
+    </tr>
+    <tr>
+      <td><strong>Prioridade #3</strong></td>
+      <td>Manutenibilidade<br><span style="font-size:11px;color:#888">(modularidade, deploy)</span></td>
+      <td>Adequação Funcional<br><span style="font-size:11px;color:#888">(correção — ACID)</span></td>
+      <td>Segurança<br><span style="font-size:11px;color:#888">(anti-cheat)</span></td>
+    </tr>
+    <tr>
+      <td><strong>Atributo dominante</strong></td>
+      <td><strong style="color:#3498db">Eficiência de Desempenho</strong></td>
+      <td><strong style="color:#2ecc71">Segurança</strong></td>
+      <td><strong style="color:#e67e22">Eficiência de Desempenho</strong></td>
+    </tr>
+  </table>
+  <div class="highlight" style="margin-top: auto;">
+    <strong>ISO 25010:</strong> cada sistema prioriza atributos de qualidade diferentes — e essas prioridades determinam o estilo arquitetural.
+  </div>
+  <span class="slide-num">2</span>
+</div>
+
+<!-- SLIDE 3: Alternativas Consideradas -->
+<div class="slide">
+  <div class="accent-bar" style="background: #555;"></div>
+  <h2>Alternativas Consideradas (por sistema)</h2>
+  <div class="three-col" style="margin-top: 8px;">
+    <div class="col">
+      <div class="alt-card" style="border-top: 3px solid #3498db;">
+        <h3 style="color:#3498db">E-commerce</h3>
+        <p><span class="check">✓</span> <strong>Microsserviços</strong></p>
+        <p><span class="cross">✗</span> Monolito Modular<br><span style="font-size:11px;color:#999">— não escala independente por domínio</span></p>
+        <p><span class="cross">✗</span> Serverless (FaaS)<br><span style="font-size:11px;color:#999">— cold start no checkout, custo imprevisível</span></p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="alt-card" style="border-top: 3px solid #2ecc71;">
+        <h3 style="color:#2ecc71">App Bancário</h3>
+        <p><span class="check">✓</span> <strong>Monolito Modular</strong></p>
+        <p><span class="cross">✗</span> Microsserviços<br><span style="font-size:11px;color:#999">— Saga é frágil para transações financeiras</span></p>
+        <p><span class="cross">✗</span> Monolito Tradicional<br><span style="font-size:11px;color:#999">— vira "big ball of mud" sem módulos</span></p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="alt-card" style="border-top: 3px solid #e67e22;">
+        <h3 style="color:#e67e22">Jogo Multiplayer</h3>
+        <p><span class="check">✓</span> <strong>Cliente-Servidor (UDP) + Eventos</strong></p>
+        <p><span class="cross">✗</span> Peer-to-Peer (P2P)<br><span style="font-size:11px;color:#999">— sem anti-cheat, não escala para 100</span></p>
+        <p><span class="cross">✗</span> HTTP Polling<br><span style="font-size:11px;color:#999">— matematicamente inviável a 60Hz</span></p>
+      </div>
+    </div>
+  </div>
+  <div class="highlight" style="margin-top: auto;">
+    <strong>Maturidade arquitetural:</strong> saber o que foi descartado — e por quê — é tão importante quanto saber o que foi escolhido. Mostra que a decisão não foi "achismo".
+  </div>
+  <span class="slide-num">3</span>
+</div>
+
+<!-- SLIDE 4: Analogias para a diretoria -->
+<div class="slide">
+  <div class="accent-bar" style="background: #8e44ad;"></div>
+  <h2>Em linguagem de diretoria</h2>
+  <div class="two-col" style="flex:0; margin-bottom: 14px;">
+    <div class="col alt-card" style="border-top: 3px solid #95a5a6;">
+      <h3>🚚 Monolito = food truck</h3>
+      <p style="font-size:14px">Uma cozinha, um caixa, uma equipe. Barato e simples de operar. Se a fila triplica, a única saída é trocar por um caminhão maior — e se o motor quebra, ninguém come.</p>
+    </div>
+    <div class="col alt-card" style="border-top: 3px solid #3498db;">
+      <h3>🏬 Microsserviços = praça de alimentação</h3>
+      <p style="font-size:14px">Cada loja abre, fecha e contrata sozinha. Se a pizzaria fecha, o resto continua vendendo. Em troca, alguém precisa administrar o shopping: segurança, limpeza, energia.</p>
+    </div>
+  </div>
+  <div class="three-col" style="flex:0;">
+    <div class="col alt-card" style="border-top: 3px solid #3498db;">
+      <h3 style="color:#3498db">E-commerce</h3>
+      <p style="font-size:13px">Praça de alimentação: na Black Friday só as lojas com fila ganham mais balcões.</p>
+    </div>
+    <div class="col alt-card" style="border-top: 3px solid #2ecc71;">
+      <h3 style="color:#2ecc71">App Bancário</h3>
+      <p style="font-size:13px">Cofre com câmeras: tudo num só lugar, uma porta, nenhum centavo sai sem registro.</p>
+    </div>
+    <div class="col alt-card" style="border-top: 3px solid #e67e22;">
+      <h3 style="color:#e67e22">Jogo Multiplayer</h3>
+      <p style="font-size:13px">Arena com árbitro: cada partida tem o seu; jogador não apita a própria falta.</p>
+    </div>
+  </div>
+  <div class="highlight" style="margin-top: auto;">
+    <strong>Não existe almoço grátis:</strong> a praça de alimentação aguenta mais gente, mas custa mais para administrar do que um food truck.
+  </div>
+  <span class="slide-num">4</span>
+</div>
+
+<!-- SLIDE 5: ADR E-commerce -->
+<div class="slide">
+  <div class="accent-bar" style="background: #3498db;"></div>
+  <h2>ADR-001: E-commerce</h2>
+  <div class="verdict" style="background: #3498db;">Microsserviços</div>
+  <div class="two-col">
+    <div class="col">
+      <h3 style="color:#43a047">Consequências positivas</h3>
+      <ul style="font-size:14px">
+        <li>Escala independente por serviço (catálogo 50 réplicas, notificações 2)</li>
+        <li>Tolerância a falhas via Circuit Breaker</li>
+        <li>Deploy independente por equipe</li>
+        <li>Liberdade tecnológica por domínio</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3 style="color:#e53935">Consequências negativas</h3>
+      <ul style="font-size:14px">
+        <li>Complexidade operacional (K8s, observabilidade)</li>
+        <li>Consistência eventual entre serviços</li>
+        <li>Latência de rede entre hops (+1-5ms)</li>
+        <li>Custo de infra mais alto</li>
+      </ul>
+    </div>
+  </div>
+  <div class="highlight">
+    <strong>Para a diretoria:</strong> e-commerce fora do ar na Black Friday = milhões em prejuízo. Microsserviços isolam falhas e cada equipe entrega features sem bloquear as outras.
+  </div>
+  <span class="slide-num">5</span>
+</div>
+
+<!-- SLIDE 6: ADR App Bancário -->
+<div class="slide">
+  <div class="accent-bar" style="background: #2ecc71;"></div>
+  <h2>ADR-002: App Bancário</h2>
+  <div class="verdict" style="background: #2ecc71;">Monolito Modular</div>
+  <div class="two-col">
+    <div class="col">
+      <h3 style="color:#43a047">Consequências positivas</h3>
+      <ul style="font-size:14px">
+        <li>Transações ACID nativas (BEGIN → COMMIT)</li>
+        <li>Superfície de ataque mínima (1 perímetro)</li>
+        <li>Auditoria centralizada para compliance</li>
+        <li>Simplicidade operacional e certificação</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3 style="color:#e53935">Consequências negativas</h3>
+      <ul style="font-size:14px">
+        <li>Escala horizontal limitada</li>
+        <li>Deploy tudo-ou-nada</li>
+        <li>Risco de acoplamento entre módulos</li>
+        <li>Ponto único de falha (mitigado com réplicas)</li>
+      </ul>
+    </div>
+  </div>
+  <div class="highlight">
+    <strong>Para a diretoria:</strong> inconsistência de saldo = processo judicial + multa do Banco Central. O monolito modular garante que cada centavo está correto, com menos risco operacional.
+  </div>
+  <span class="slide-num">6</span>
+</div>
+
+<!-- SLIDE 7: ADR Jogo Multiplayer -->
+<div class="slide">
+  <div class="accent-bar" style="background: #e67e22;"></div>
+  <h2>ADR-003: Jogo Multiplayer</h2>
+  <div class="verdict" style="background: #e67e22;">Cliente-Servidor Autoritativo (UDP) + Eventos</div>
+  <div class="two-col">
+    <div class="col">
+      <h3 style="color:#43a047">Consequências positivas</h3>
+      <ul style="font-size:14px">
+        <li>Latência mínima via UDP (pacote perdido não trava o jogo)</li>
+        <li>Servidor autoritativo previne trapaças</li>
+        <li>Escala horizontal por sala (1 partida = 1 server)</li>
+        <li>Backend desacoplado via eventos (Kafka)</li>
+      </ul>
+    </div>
+    <div class="col">
+      <h3 style="color:#e53935">Consequências negativas</h3>
+      <ul style="font-size:14px">
+        <li>Game server stateful (crash = partida perdida)</li>
+        <li>Sincronização complexa (100 clientes, 60Hz)</li>
+        <li>Custo alto de servidores dedicados</li>
+        <li>Protocolo de rede próprio + dependência da rede do jogador</li>
+      </ul>
+    </div>
+  </div>
+  <div class="highlight">
+    <strong>Para a diretoria:</strong> lag = frustração = desinstalação. A arquitetura garante a experiência que retém jogadores e gera receita (battle pass, skins).
+  </div>
+  <span class="slide-num">7</span>
+</div>
+
+<!-- SLIDE 8: Diagrama C4 Container (E-commerce) -->
+<div class="slide">
+  <div class="accent-bar" style="background: #3498db;"></div>
+  <h2>E-commerce — C4 Container</h2>
+  <div style="flex:1; display:flex; justify-content:center; align-items:center; min-height:0;">
+    <svg style="height:100%; width:auto; max-width:100%;" role="img" aria-label="Diagrama C4 nível 2 (Container) do E-commerce" viewBox="0 0 1200 950" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#555"/>
+    </marker>
+    <marker id="arr-async" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#C0652A"/>
+    </marker>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="116%">
+      <feDropShadow dx="1" dy="2" stdDeviation="3" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="grad-person" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B4F8A"/>
+      <stop offset="100%" stop-color="#073D6B"/>
+    </linearGradient>
+    <linearGradient id="grad-container" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A9AE1"/>
+      <stop offset="100%" stop-color="#3878B5"/>
+    </linearGradient>
+    <linearGradient id="grad-db" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3878B5"/>
+      <stop offset="100%" stop-color="#2C5F8F"/>
+    </linearGradient>
+    <linearGradient id="grad-broker" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8862F"/>
+      <stop offset="100%" stop-color="#C0652A"/>
+    </linearGradient>
+    <linearGradient id="grad-ext" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8E8E8E"/>
+      <stop offset="100%" stop-color="#6E6E6E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="950" fill="#FAFBFC"/>
+
+  <!-- Title -->
+  <text x="490" y="30" font-size="17" font-weight="700" fill="#1a1a1a" letter-spacing="0.3">E-commerce — Diagrama C4 (Container)</text>
+  <text x="490" y="48" font-size="11" fill="#888" letter-spacing="0.2">Nível 2 do C4 Model — visão de containers dentro do sistema</text>
+
+  <!-- ══════════ PERSON ══════════ -->
+  <g filter="url(#shadow)">
+    <rect x="410" y="68" width="200" height="68" rx="10" fill="url(#grad-person)"/>
+  </g>
+  <!-- Person icon -->
+  <circle cx="440" cy="94" r="10" fill="none" stroke="#ADC9E0" stroke-width="1.5"/>
+  <line x1="440" y1="104" x2="440" y2="116" stroke="#ADC9E0" stroke-width="1.5"/>
+  <line x1="432" y1="110" x2="448" y2="110" stroke="#ADC9E0" stroke-width="1.5"/>
+  <!-- Person text -->
+  <text x="460" y="98" fill="#fff" font-size="14" font-weight="700">Cliente</text>
+  <text x="460" y="114" fill="#ADC9E0" font-size="9">[Pessoa] Navega e compra produtos</text>
+
+  <!-- ══════════ SYSTEM BOUNDARY ══════════ -->
+  <rect x="20" y="165" width="940" height="745" rx="12" fill="none" stroke="#B0B8C4" stroke-width="1.8" stroke-dasharray="10,5"/>
+  <text x="36" y="186" font-size="12" fill="#6B7785" font-weight="600" letter-spacing="0.5">PLATAFORMA E-COMMERCE</text>
+  <text x="251" y="186" font-size="10" fill="#A0A8B0">[Sistema]</text>
+
+  <!-- ══════════ API GATEWAY ══════════ -->
+  <g filter="url(#shadow)">
+    <rect x="370" y="208" width="240" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="490" y="233" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">API Gateway</text>
+  <text x="490" y="250" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Kong / NGINX]</text>
+
+  <!-- ══════════ SERVICES ══════════ -->
+  <!-- Catálogo -->
+  <g filter="url(#shadow)">
+    <rect x="32" y="330" width="200" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="132" y="355" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Catálogo</text>
+  <text x="132" y="372" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Java / Spring Boot]</text>
+
+  <!-- Carrinho -->
+  <g filter="url(#shadow)">
+    <rect x="257" y="330" width="200" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="357" y="355" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Carrinho</text>
+  <text x="357" y="372" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Node.js / Express]</text>
+
+  <!-- Pagamento -->
+  <g filter="url(#shadow)">
+    <rect x="482" y="330" width="200" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="582" y="355" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Pagamento</text>
+  <text x="582" y="372" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Java / Spring Boot]</text>
+
+  <!-- Pedidos -->
+  <g filter="url(#shadow)">
+    <rect x="707" y="330" width="200" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="807" y="355" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Pedidos</text>
+  <text x="807" y="372" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Java / Spring Boot]</text>
+
+  <!-- ══════════ DATABASES ══════════ -->
+  <!-- Catálogo DB -->
+  <g filter="url(#shadow)">
+    <ellipse cx="132" cy="454" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="72" y="454" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="132" cy="486" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="132" cy="454" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="132" y="476" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">PostgreSQL</text>
+
+  <!-- Carrinho DB -->
+  <g filter="url(#shadow)">
+    <ellipse cx="357" cy="454" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="297" y="454" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="357" cy="486" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="357" cy="454" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="357" y="476" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">Redis</text>
+
+  <!-- Pagamento DB -->
+  <g filter="url(#shadow)">
+    <ellipse cx="582" cy="454" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="522" y="454" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="582" cy="486" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="582" cy="454" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="582" y="476" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">PostgreSQL</text>
+
+  <!-- Pedidos DB -->
+  <g filter="url(#shadow)">
+    <ellipse cx="807" cy="454" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="747" y="454" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="807" cy="486" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="807" cy="454" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="807" y="476" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">PostgreSQL</text>
+
+  <!-- ══════════ MESSAGE BROKER ══════════ -->
+  <g filter="url(#shadow)">
+    <rect x="320" y="548" width="300" height="58" rx="8" fill="url(#grad-broker)"/>
+  </g>
+  <text x="470" y="574" text-anchor="middle" fill="#fff" font-size="14" font-weight="700">Message Broker</text>
+  <text x="470" y="591" text-anchor="middle" fill="#F5D8BE" font-size="9">[Container: Apache Kafka]</text>
+
+  <!-- ══════════ ASYNC SERVICES ══════════ -->
+  <!-- Notificações -->
+  <g filter="url(#shadow)">
+    <rect x="90" y="670" width="230" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="205" y="695" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Notificações</text>
+  <text x="205" y="712" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Python / FastAPI]</text>
+
+  <!-- Recomendação -->
+  <g filter="url(#shadow)">
+    <rect x="590" y="670" width="230" height="58" rx="8" fill="url(#grad-container)"/>
+  </g>
+  <text x="705" y="695" text-anchor="middle" fill="#fff" font-size="13" font-weight="700">Serv. Recomendação</text>
+  <text x="705" y="712" text-anchor="middle" fill="#B8D8F5" font-size="9">[Container: Python / ML Pipeline]</text>
+
+  <!-- Async DBs -->
+  <g filter="url(#shadow)">
+    <ellipse cx="205" cy="790" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="145" y="790" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="205" cy="822" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="205" cy="790" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="205" y="812" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">MongoDB</text>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="705" cy="790" rx="60" ry="10" fill="#2C5F8F"/>
+    <rect x="645" y="790" width="120" height="32" fill="url(#grad-db)"/>
+    <ellipse cx="705" cy="822" rx="60" ry="10" fill="#2C5F8F"/>
+    <ellipse cx="705" cy="790" rx="60" ry="10" fill="#3A7FBD"/>
+  </g>
+  <text x="705" y="812" text-anchor="middle" fill="#fff" font-size="10" font-weight="600">Elasticsearch</text>
+
+  <!-- ══════════ EXTERNAL SYSTEMS ══════════ -->
+  <g filter="url(#shadow)">
+    <rect x="985" y="315" width="195" height="68" rx="10" fill="url(#grad-ext)"/>
+  </g>
+  <text x="1083" y="343" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Gateway de Pagamento</text>
+  <text x="1083" y="358" text-anchor="middle" fill="#D4D4D4" font-size="9">[Sistema Externo]</text>
+  <text x="1083" y="372" text-anchor="middle" fill="#D4D4D4" font-size="9">Stripe / PagSeguro</text>
+
+  <g filter="url(#shadow)">
+    <rect x="985" y="665" width="195" height="68" rx="10" fill="url(#grad-ext)"/>
+  </g>
+  <text x="1083" y="693" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">Serviço de Email</text>
+  <text x="1083" y="708" text-anchor="middle" fill="#D4D4D4" font-size="9">[Sistema Externo]</text>
+  <text x="1083" y="722" text-anchor="middle" fill="#D4D4D4" font-size="9">SendGrid / SES</text>
+
+  <!-- ══════════ ARROWS ══════════ -->
+  <!-- Cliente → API Gateway -->
+  <line x1="510" y1="136" x2="490" y2="206" stroke="#555" stroke-width="1.6" marker-end="url(#arr)"/>
+  <rect x="474" y="158" width="52" height="16" rx="3" fill="#FAFBFC" fill-opacity="0.9"/>
+  <text x="500" y="170" text-anchor="middle" font-size="9" fill="#555" font-weight="600">HTTPS</text>
+
+  <!-- API Gateway → Services -->
+  <line x1="425" y1="266" x2="180" y2="328" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="460" y1="266" x2="380" y2="328" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="520" y1="266" x2="560" y2="328" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="560" y1="266" x2="760" y2="328" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="260" y="295" font-size="8" fill="#888">REST</text>
+  <text x="410" y="295" font-size="8" fill="#888">REST</text>
+  <text x="540" y="295" font-size="8" fill="#888">REST</text>
+  <text x="670" y="295" font-size="8" fill="#888">REST</text>
+
+  <!-- Services → DBs -->
+  <line x1="132" y1="388" x2="132" y2="442" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="357" y1="388" x2="357" y2="442" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="582" y1="388" x2="582" y2="442" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="807" y1="388" x2="807" y2="442" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+
+  <!-- Pagamento → Kafka -->
+  <line x1="560" y1="388" x2="500" y2="546" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3" marker-end="url(#arr-async)"/>
+  <!-- Pedidos → Kafka -->
+  <line x1="790" y1="388" x2="570" y2="546" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3" marker-end="url(#arr-async)"/>
+  <text x="700" y="480" font-size="8" fill="#C0652A" font-weight="600">Publica eventos</text>
+
+  <!-- Kafka → Async services -->
+  <line x1="400" y1="606" x2="260" y2="668" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3" marker-end="url(#arr-async)"/>
+  <line x1="540" y1="606" x2="650" y2="668" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3" marker-end="url(#arr-async)"/>
+  <text x="290" y="638" font-size="8" fill="#C0652A" font-weight="600">Consome</text>
+  <text x="620" y="638" font-size="8" fill="#C0652A" font-weight="600">Consome</text>
+
+  <!-- Async services → DBs -->
+  <line x1="205" y1="728" x2="205" y2="778" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+  <line x1="705" y1="728" x2="705" y2="778" stroke="#555" stroke-width="1" marker-end="url(#arr)"/>
+
+  <!-- Pagamento → Gateway externo -->
+  <line x1="682" y1="355" x2="983" y2="349" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="830" y="344" font-size="8" fill="#888">HTTPS</text>
+
+  <!-- Notificações → Email externo -->
+  <line x1="320" y1="699" x2="983" y2="699" stroke="#555" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="650" y="692" font-size="8" fill="#888">SMTP / API</text>
+
+  <!-- ══════════ LEGEND ══════════ -->
+  <rect x="20" y="918" width="1160" height="28" rx="4" fill="#F0F2F5"/>
+  <rect x="32" y="924" width="14" height="14" rx="3" fill="url(#grad-person)"/>
+  <text x="52" y="935" font-size="9" fill="#555">Pessoa</text>
+  <rect x="110" y="924" width="14" height="14" rx="3" fill="url(#grad-container)"/>
+  <text x="130" y="935" font-size="9" fill="#555">Container</text>
+  <rect x="210" y="924" width="14" height="14" rx="3" fill="url(#grad-db)"/>
+  <text x="230" y="935" font-size="9" fill="#555">Banco de Dados</text>
+  <rect x="340" y="924" width="14" height="14" rx="3" fill="url(#grad-broker)"/>
+  <text x="360" y="935" font-size="9" fill="#555">Message Broker</text>
+  <rect x="470" y="924" width="14" height="14" rx="3" fill="url(#grad-ext)"/>
+  <text x="490" y="935" font-size="9" fill="#555">Sistema Externo</text>
+  <line x1="600" y1="931" x2="640" y2="931" stroke="#555" stroke-width="1.2"/>
+  <text x="648" y="935" font-size="9" fill="#555">Síncrono</text>
+  <line x1="720" y1="931" x2="760" y2="931" stroke="#C0652A" stroke-width="1.2" stroke-dasharray="6,3"/>
+  <text x="768" y="935" font-size="9" fill="#555">Assíncrono (eventos)</text>
+
+</svg>
+  </div>
+  <p style="font-size: 11px; color: #999; text-align: center;">Linha sólida = chamada síncrona (REST) · linha tracejada = evento assíncrono (Kafka) · arquivo: <code>diagramas/ecommerce-c4-container.svg</code></p>
+  <span class="slide-num">8</span>
+</div>
+
+<!-- SLIDE 9: Comparativo -->
+<div class="slide">
+  <div class="accent-bar" style="background: linear-gradient(90deg, #3498db, #2ecc71, #e67e22);"></div>
+  <h2>Comparativo de Decisões</h2>
+  <table style="margin-top: 10px;">
+    <tr>
+      <th></th>
+      <th style="color:#3498db">E-commerce</th>
+      <th style="color:#2ecc71">App Bancário</th>
+      <th style="color:#e67e22">Jogo Multiplayer</th>
+    </tr>
+    <tr><td><strong>Estilo</strong></td><td>Microsserviços</td><td>Monolito Modular</td><td>Cliente-Servidor + Eventos</td></tr>
+    <tr><td><strong>RNF dominante</strong></td><td>Escalabilidade elástica</td><td>Segurança + ACID</td><td>Latência &lt;50ms</td></tr>
+    <tr><td><strong>Comunicação</strong></td><td>REST + Kafka</td><td>Chamadas internas</td><td>UDP 60Hz + Kafka</td></tr>
+    <tr><td><strong>Escala</strong></td><td>Horizontal por serviço</td><td>Vertical + réplicas</td><td>Horizontal por sala</td></tr>
+    <tr><td><strong>Consistência</strong></td><td>Eventual</td><td>Forte (ACID)</td><td>Autoritativa (server)</td></tr>
+    <tr><td><strong>Maior custo</strong></td><td>Complexidade ops</td><td>Escala limitada</td><td>Servidores dedicados</td></tr>
+  </table>
+  <div class="highlight">
+    <strong>Não existe almoço grátis:</strong> toda escolha ganha algo e perde algo. A engenharia está em escolher <em>qual</em> trade-off aceitar.
+  </div>
+  <span class="slide-num">9</span>
+</div>
+
+<!-- SLIDE 10: Simulação de Crise (10x em 1 mês) -->
+<div class="slide">
+  <div class="accent-bar" style="background: #e53935;"></div>
+  <h2 style="font-size:22px; margin-bottom:10px;"><span class="crisis-badge" style="margin:0 8px 0 0;">SIMULAÇÃO DE CRISE</span>"O que acontece se esse sistema crescer 10x em 1 mês?"</h2>
+  <div style="flex:1; display:flex; flex-direction:column; gap:10px; margin-top:4px;">
+    <div style="background:#e3f2fd; border-radius:8px; padding:12px 18px;">
+      <h3 style="color:#3498db; margin-bottom:4px; font-size:15px;">E-commerce: Black Friday ou nova base permanente</h3>
+      <p style="font-size:13px"><span class="check">Aguenta.</span> Kubernetes escala cada microsserviço independentemente (HPA). Catálogo: 10→100 réplicas; Notificações quase não muda. <strong>Se for pico:</strong> a conta sobe só nos dias de pico. <strong>Se for sustentado:</strong> o custo sobe de vez, mas junto com a receita; usar instâncias reservadas barateia. <strong>Risco:</strong> Kafka e bancos viram gargalo — exige particionamento.</p>
+    </div>
+    <div style="background:#e8f5e9; border-radius:8px; padding:12px 18px;">
+      <h3 style="color:#2ecc71; margin-bottom:4px; font-size:15px;">App Bancário: 10× clientes Pix</h3>
+      <p style="font-size:13px"><span class="warn">Parcialmente.</span> Escala vertical tem teto. Réplicas de leitura seguram consultas, mas escritas ficam no primário. <strong>Plano B:</strong> extrair módulo de Pix para serviço isolado — primeiro passo para microsserviços, guiado pela demanda real.</p>
+    </div>
+    <div style="background:#fff3e0; border-radius:8px; padding:12px 18px;">
+      <h3 style="color:#e67e22; margin-bottom:4px; font-size:15px;">Jogo: lançamento viral (10× jogadores)</h3>
+      <p style="font-size:13px"><span class="check">Aguenta, por design.</span> Cada partida é isolada. 10× jogadores = 10× servidores, provisionados automaticamente. <strong>Risco:</strong> Matchmaking pode ficar lento. <strong>Mitigação:</strong> instâncias spot (−70% custo), cache de ranking.</p>
+    </div>
+  </div>
+  <span class="slide-num">10</span>
+</div>
+
+<!-- SLIDE 11: Por que ADR importa -->
+<div class="slide">
+  <div class="accent-bar" style="background: #555;"></div>
+  <h2>Por que documentar a decisão (ADR)?</h2>
+  <div style="flex:1; display:flex; flex-direction:column; justify-content:center;">
+    <div class="two-col" style="align-items:center;">
+      <div class="col">
+        <h3>O diagrama mostra o <em>quê</em></h3>
+        <ul style="font-size:15px; line-height:1.7">
+          <li>Componentes e suas relações</li>
+          <li>Fluxo de dados</li>
+          <li>Tecnologias escolhidas</li>
+        </ul>
+      </div>
+      <div class="col">
+        <h3>O ADR registra o <em>porquê</em></h3>
+        <ul style="font-size:15px; line-height:1.7">
+          <li>Qual problema de negócio motivou</li>
+          <li>Quais alternativas foram descartadas</li>
+          <li>Quais custos a equipe aceitou</li>
+        </ul>
+      </div>
+    </div>
+    <div class="highlight-green" style="margin-top: 16px;">
+      <strong>Para o stakeholder que só liga para dinheiro e prazos:</strong> traduza a decisão técnica em impacto de negócio. Não diga "escolhemos Event-Driven". Diga: "escolhemos Event-Driven para economizar 40% em servidores ociosos e entregar o MVP em 3 meses em vez de 6."
+    </div>
+  </div>
+  <span class="slide-num">11</span>
+</div>
+
+<!-- SLIDE 12: Processo de decisão -->
+<div class="slide">
+  <div class="accent-bar" style="background: #555;"></div>
+  <h2>O processo de decisão arquitetural</h2>
+  <div style="flex:1; display:flex; align-items:center; justify-content:center;">
+    <div style="display:flex; gap:12px; align-items:center;">
+      <div style="background:#e3f2fd; border-radius:10px; padding:18px 16px; text-align:center; width:150px;">
+        <div style="font-size:28px; margin-bottom:6px;">1</div>
+        <h3 style="font-size:14px; color:#3498db; margin-bottom:4px;">Requisitos</h3>
+        <p style="font-size:11px;">Quais RNFs são críticos?<br>ISO 25010</p>
+      </div>
+      <div style="font-size:24px; color:#bbb;">→</div>
+      <div style="background:#e8f5e9; border-radius:10px; padding:18px 16px; text-align:center; width:150px;">
+        <div style="font-size:28px; margin-bottom:6px;">2</div>
+        <h3 style="font-size:14px; color:#43a047; margin-bottom:4px;">Alternativas</h3>
+        <p style="font-size:11px;">Listar opções viáveis com prós e contras</p>
+      </div>
+      <div style="font-size:24px; color:#bbb;">→</div>
+      <div style="background:#fff3e0; border-radius:10px; padding:18px 16px; text-align:center; width:150px;">
+        <div style="font-size:28px; margin-bottom:6px;">3</div>
+        <h3 style="font-size:14px; color:#e67e22; margin-bottom:4px;">Trade-offs</h3>
+        <p style="font-size:11px;">Qual custo estou disposto a pagar?</p>
+      </div>
+      <div style="font-size:24px; color:#bbb;">→</div>
+      <div style="background:#fce4ec; border-radius:10px; padding:18px 16px; text-align:center; width:150px;">
+        <div style="font-size:28px; margin-bottom:6px;">4</div>
+        <h3 style="font-size:14px; color:#e53935; margin-bottom:4px;">Documentar</h3>
+        <p style="font-size:11px;">ADR: registrar o porquê para o futuro</p>
+      </div>
+    </div>
+  </div>
+  <div class="highlight" style="margin-top: auto;">
+    <strong>Decisão baseada em evidência:</strong> cada passo reduz o "achismo" e aproxima a decisão da engenharia real. O ADR é o registro permanente desse raciocínio.
+  </div>
+  <span class="slide-num">12</span>
+</div>
+
+<!-- SLIDE 13: Encerramento -->
+<div class="slide center">
+  <div class="accent-bar" style="background: linear-gradient(90deg, #3498db, #2ecc71, #e67e22);"></div>
+  <h1 style="font-size: 34px; margin-bottom: 20px;">A melhor arquitetura...</h1>
+  <p style="font-size: 20px; color: #555; max-width: 700px; line-height: 1.8;">
+    ...resolve o problema <strong>de agora</strong> com o menor custo de complexidade,<br>
+    deixando a porta aberta para evoluir<br>
+    quando o contexto mudar.
+  </p>
+  <div style="margin-top: 40px;">
+    <span class="tag" style="background:#3498db">Microsserviços</span>
+    <span class="tag" style="background:#2ecc71">Monolito Modular</span>
+    <span class="tag" style="background:#e67e22">Cliente-Servidor + Eventos</span>
+  </div>
+  <p style="font-size: 13px; color: #bbb; margin-top: 30px;">Matheus Vitor — Arquitetura de Software — Oxygeni Hub</p>
+  <span class="slide-num">13</span>
+</div>
+
+</body>
+</html>
